@@ -6,8 +6,8 @@ describe('On LinkedIn', ()=>{
             Cypress.on('uncaught:exception', (err, runnable) => {
   return false
 })
-            cy.get('#username').type('ana.antonie19@gmail.com');
-            cy.get('#password').type('Welcomasinaorhom');
+            cy.get('#username').type('testmail@gmail.com');
+            cy.get('#password').type('testpassword');
             cy.get('.btn__primary--large').click();
             cy.get('#ember15').should('exist');
 
